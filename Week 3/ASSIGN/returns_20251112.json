@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 101,
+    "Title": "JSON Book 1",
+    "Author": "J. Son",
+    "Condition": "Good"
+  },
+  {
+    "Id": 102,
+    "Title": "JSON Book 2",
+    "Author": "J. Son",
+    "Condition": "Worn"
+  },
+  {
+    "Id": 103,
+    "Title": "JSON Book 3",
+    "Author": "J. Son",
+    "Condition": "Damaged"
+  },
+  {
+    "Id": 104,
+    "Title": "New JSON Book",
+    "Author": "J. Son",
+    "Condition": "New"
+  }
+]

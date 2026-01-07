@@ -1,0 +1,213 @@
+# Library Check-In System
+
+A command-line tool used by a tiny community library to check-in returned books and produce daily summaries.
+
+## Features
+
+- **Domain Modeling**: Uses proper enums and classes with appropriate access modifiers
+- **Multiple Input Formats**: Supports both CSV and JSON input files using strategy pattern
+- **CSV Processing**: Parses CSV files into DataTable and maps to Book objects
+- **JSON Processing**: Parses JSON files with validation and error handling
+- **Penalty Calculation**: Computes penalty scores based on book condition with math-based clamping
+- **Report Generation**: Creates daily summary reports with timestamps
+- **Configuration Support**: Configurable output directory and settings via JSON config file
+- **Error Handling**: Comprehensive validation and friendly error messages
+- **Unit Testing**: Tests for edge cases and validation including JSON parsing
+
+## Project Structure
+
+```
+Assignment/
+├── Domain/
+│   ├── BookCondition.cs    # Enum for book conditions
+│   └── Book.cs             # Book class with properties and methods
+├── IO/
+│   ├── CsvBookParser.cs    # CSV file parsing logic
+│   ├── JsonBookParser.cs   # JSON file parsing logic (Stretch Goal)
+│   ├── BookFileParser.cs   # Unified parser using strategy pattern (Stretch Goal)
+│   ├── ReportGenerator.cs  # Report generation and file output
+│   └── AppConfiguration.cs # Configuration management (Stretch Goal)
+├── Tests/
+│   └── UnitTests.cs        # Unit tests for the system
+├── SampleData/
+│   ├── returns_20241003.csv # Sample CSV file
+│   └── returns_20241003.json # Sample JSON file (Stretch Goal)
+├── out/                    # Generated reports directory
+├── config.json             # Configuration file (Stretch Goal)
+└── Program.cs              # Main console application
+```
+
+## Usage
+
+### Running the Application
+
+1. **With default file (auto-detects CSV or JSON for today's date):**
+   ```bash
+   dotnet run
+   ```
+
+2. **With specific CSV file:**
+   ```bash
+   dotnet run "./SampleData/returns_20241002.csv"
+   ```
+
+3. **With specific JSON file:**
+   ```bash
+   dotnet run "./SampleData/returns_20241003.json"
+   ```
+
+4. **Run unit tests:**
+   ```bash
+   dotnet run --test
+   ```
+
+### Input File Formats
+
+#### CSV Format
+```csv
+Id,Title,Author,Condition
+1,The Great Gatsby,F. Scott Fitzgerald,Good
+2,To Kill a Mockingbird,Harper Lee,Worn
+```
+
+#### JSON Format (Stretch Goal)
+```json
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "condition": "Good"
+    },
+    {
+      "id": 2,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "condition": "Worn"
+    }
+  ]
+}
+```
+
+**Valid Conditions:** New, Good, Worn, Damaged
+
+### Configuration (Stretch Goal)
+
+The application supports configuration via `config.json`:
+
+```json
+{
+  "outputDirectory": "./out",
+  "defaultInputDirectory": "./SampleData",
+  "includeTimestampInFilename": true,
+  "maxPenaltyScore": 100,
+  "minPenaltyScore": 0
+}
+```
+
+### Penalty Scoring
+
+- **New**: -1 (clamped to 0)
+- **Good**: 0
+- **Worn**: 3
+- **Damaged**: 10
+
+All scores are clamped to the range [0, 100].
+
+## Design Decisions
+
+### Access Modifiers
+
+1. **Book Properties**: Public getters with private setters to ensure controlled access while allowing object initialization
+2. **CsvBookParser.ParseCsvFile()**: Public static method for easy access from main program
+3. **Book.CalculatePenaltyScore()**: Public method to allow external penalty calculations
+4. **Private helper methods**: Used for internal implementation details that shouldn't be exposed
+
+### Namespaces
+
+- **LibraryCheckIn.Domain**: Contains business logic and domain models
+- **LibraryCheckIn.IO**: Contains file processing and report generation logic
+- **LibraryCheckIn.Tests**: Contains unit tests
+
+### Design Patterns (Stretch Goals)
+
+- **Strategy Pattern**: Used for file parsing with `IBookFileParser` interface and multiple implementations
+- **Configuration Pattern**: Centralized configuration management with JSON file support
+
+### Error Handling
+
+- File existence validation
+- CSV/JSON format validation
+- Enum parsing validation
+- Using statements for proper resource disposal
+- Comprehensive exception handling with user-friendly messages
+
+## Sample Output
+
+The application generates daily summary reports in the `./out/` directory with the following format:
+
+```
+LIBRARY CHECK-IN DAILY SUMMARY
+================================
+
+Date/Time Processed: 2025-10-03 14:30:25
+
+Total Returns: 10
+
+Count by Condition:
+  New: 2
+  Good: 3
+  Worn: 3
+  Damaged: 2
+
+Top 5 Titles by Penalty Score (Highest First):
+  1. Pride and Prejudice by Jane Austen - Damaged (Penalty: 10)
+  2. The Hobbit by J.R.R. Tolkien - Damaged (Penalty: 10)
+  3. To Kill a Mockingbird by Harper Lee - Worn (Penalty: 3)
+  4. Lord of the Flies by William Golding - Worn (Penalty: 3)
+  5. Fahrenheit 451 by Ray Bradbury - Worn (Penalty: 3)
+
+Report generated by LibraryCheckIn System
+```
+
+## Stretch Goals Implemented
+
+✅ **Multiple Input Formats**: Supports both CSV and JSON inputs using strategy pattern with interfaces  
+✅ **Configuration File**: Simple configuration file for output directory and other settings
+
+## Dependencies
+
+- .NET 9.0
+- System.Data (for DataTable functionality)
+- System.Text.Json (for JSON parsing)
+
+## Building and Running
+
+```bash
+# Build the project
+dotnet build
+
+# Run the application
+dotnet run
+
+# Run with specific CSV file
+dotnet run "./SampleData/returns_20241002.csv"
+
+# Run with specific JSON file
+dotnet run "./SampleData/returns_20241003.json"
+
+# Run unit tests
+dotnet run --test
+```
+
+## Testing
+
+The application includes comprehensive unit tests covering:
+- Book creation and validation
+- Penalty calculation and clamping
+- CSV parsing edge cases
+- JSON parsing validation
+- Invalid enum handling
+- Configuration loading
+- Unified file parser functionality

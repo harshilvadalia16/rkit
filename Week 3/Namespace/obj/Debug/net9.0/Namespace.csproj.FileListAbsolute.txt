@@ -1,0 +1,14 @@
+/Users/harshilvadalia/Desktop/Week 3/Namespace/obj/Debug/net9.0/Namespace.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harshilvadalia/Desktop/Week 3/Namespace/obj/Debug/net9.0/Namespace.AssemblyInfoInputs.cache
+/Users/harshilvadalia/Desktop/Week 3/Namespace/obj/Debug/net9.0/Namespace.AssemblyInfo.cs
+/Users/harshilvadalia/Desktop/Week 3/Namespace/obj/Debug/net9.0/Namespace.csproj.CoreCompileInputs.cache
+/Users/harshilvadalia/Desktop/Week 3/Namespace/bin/Debug/net9.0/Namespace
+/Users/harshilvadalia/Desktop/Week 3/Namespace/bin/Debug/net9.0/Namespace.deps.json
+/Users/harshilvadalia/Desktop/Week 3/Namespace/bin/Debug/net9.0/Namespace.runtimeconfig.json
+/Users/harshilvadalia/Desktop/Week 3/Namespace/bin/Debug/net9.0/Namespace.dll
+/Users/harshilvadalia/Desktop/Week 3/Namespace/bin/Debug/net9.0/Namespace.pdb
+/Users/harshilvadalia/Desktop/Week 3/Namespace/obj/Debug/net9.0/Namespace.dll
+/Users/harshilvadalia/Desktop/Week 3/Namespace/obj/Debug/net9.0/refint/Namespace.dll
+/Users/harshilvadalia/Desktop/Week 3/Namespace/obj/Debug/net9.0/Namespace.pdb
+/Users/harshilvadalia/Desktop/Week 3/Namespace/obj/Debug/net9.0/Namespace.genruntimeconfig.cache
+/Users/harshilvadalia/Desktop/Week 3/Namespace/obj/Debug/net9.0/ref/Namespace.dll

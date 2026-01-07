@@ -1,0 +1,14 @@
+/Users/harshilvadalia/Desktop/Week 3/FileOp/bin/Debug/net9.0/FileOp
+/Users/harshilvadalia/Desktop/Week 3/FileOp/bin/Debug/net9.0/FileOp.deps.json
+/Users/harshilvadalia/Desktop/Week 3/FileOp/bin/Debug/net9.0/FileOp.runtimeconfig.json
+/Users/harshilvadalia/Desktop/Week 3/FileOp/bin/Debug/net9.0/FileOp.dll
+/Users/harshilvadalia/Desktop/Week 3/FileOp/bin/Debug/net9.0/FileOp.pdb
+/Users/harshilvadalia/Desktop/Week 3/FileOp/obj/Debug/net9.0/FileOp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harshilvadalia/Desktop/Week 3/FileOp/obj/Debug/net9.0/FileOp.AssemblyInfoInputs.cache
+/Users/harshilvadalia/Desktop/Week 3/FileOp/obj/Debug/net9.0/FileOp.AssemblyInfo.cs
+/Users/harshilvadalia/Desktop/Week 3/FileOp/obj/Debug/net9.0/FileOp.csproj.CoreCompileInputs.cache
+/Users/harshilvadalia/Desktop/Week 3/FileOp/obj/Debug/net9.0/FileOp.dll
+/Users/harshilvadalia/Desktop/Week 3/FileOp/obj/Debug/net9.0/refint/FileOp.dll
+/Users/harshilvadalia/Desktop/Week 3/FileOp/obj/Debug/net9.0/FileOp.pdb
+/Users/harshilvadalia/Desktop/Week 3/FileOp/obj/Debug/net9.0/FileOp.genruntimeconfig.cache
+/Users/harshilvadalia/Desktop/Week 3/FileOp/obj/Debug/net9.0/ref/FileOp.dll

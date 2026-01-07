@@ -1,0 +1,34 @@
+{
+  "books": [
+    {
+      "id": 21,
+      "title": "The Lord of the Rings",
+      "author": "J.R.R. Tolkien",
+      "condition": "Good"
+    },
+    {
+      "id": 22,
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "condition": "Worn"
+    },
+    {
+      "id": 23,
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "condition": "New"
+    },
+    {
+      "id": 24,
+      "title": "Moby Dick",
+      "author": "Herman Melville",
+      "condition": "Damaged"
+    },
+    {
+      "id": 25,
+      "title": "Great Expectations",
+      "author": "Charles Dickens",
+      "condition": "Good"
+    }
+  ]
+}

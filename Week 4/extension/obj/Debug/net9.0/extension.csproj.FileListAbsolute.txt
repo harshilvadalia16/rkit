@@ -1,0 +1,14 @@
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/bin/Debug/net9.0/extension
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/bin/Debug/net9.0/extension.deps.json
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/bin/Debug/net9.0/extension.runtimeconfig.json
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/bin/Debug/net9.0/extension.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/bin/Debug/net9.0/extension.pdb
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/obj/Debug/net9.0/extension.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/obj/Debug/net9.0/extension.AssemblyInfoInputs.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/obj/Debug/net9.0/extension.AssemblyInfo.cs
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/obj/Debug/net9.0/extension.csproj.CoreCompileInputs.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/obj/Debug/net9.0/extension.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/obj/Debug/net9.0/refint/extension.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/obj/Debug/net9.0/extension.pdb
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/obj/Debug/net9.0/extension.genruntimeconfig.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 4/extension/obj/Debug/net9.0/ref/extension.dll

@@ -1,0 +1,14 @@
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/bin/Debug/net9.0/genericcol
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/bin/Debug/net9.0/genericcol.deps.json
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/bin/Debug/net9.0/genericcol.runtimeconfig.json
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/bin/Debug/net9.0/genericcol.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/bin/Debug/net9.0/genericcol.pdb
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/obj/Debug/net9.0/genericcol.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/obj/Debug/net9.0/genericcol.AssemblyInfoInputs.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/obj/Debug/net9.0/genericcol.AssemblyInfo.cs
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/obj/Debug/net9.0/genericcol.csproj.CoreCompileInputs.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/obj/Debug/net9.0/genericcol.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/obj/Debug/net9.0/refint/genericcol.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/obj/Debug/net9.0/genericcol.pdb
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/obj/Debug/net9.0/genericcol.genruntimeconfig.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 4/genericcol/obj/Debug/net9.0/ref/genericcol.dll

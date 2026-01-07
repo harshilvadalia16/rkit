@@ -1,0 +1,7 @@
+{
+  "outputDirectory": "./out",
+  "defaultInputDirectory": "./SampleData",
+  "includeTimestampInFilename": true,
+  "maxPenaltyScore": 100,
+  "minPenaltyScore": 0
+}

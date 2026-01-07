@@ -1,0 +1,14 @@
+/Users/harshilvadalia/Desktop/Week 3/Datatables/bin/Debug/net9.0/Datatables
+/Users/harshilvadalia/Desktop/Week 3/Datatables/bin/Debug/net9.0/Datatables.deps.json
+/Users/harshilvadalia/Desktop/Week 3/Datatables/bin/Debug/net9.0/Datatables.runtimeconfig.json
+/Users/harshilvadalia/Desktop/Week 3/Datatables/bin/Debug/net9.0/Datatables.dll
+/Users/harshilvadalia/Desktop/Week 3/Datatables/bin/Debug/net9.0/Datatables.pdb
+/Users/harshilvadalia/Desktop/Week 3/Datatables/obj/Debug/net9.0/Datatables.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harshilvadalia/Desktop/Week 3/Datatables/obj/Debug/net9.0/Datatables.AssemblyInfoInputs.cache
+/Users/harshilvadalia/Desktop/Week 3/Datatables/obj/Debug/net9.0/Datatables.AssemblyInfo.cs
+/Users/harshilvadalia/Desktop/Week 3/Datatables/obj/Debug/net9.0/Datatables.csproj.CoreCompileInputs.cache
+/Users/harshilvadalia/Desktop/Week 3/Datatables/obj/Debug/net9.0/Datatables.dll
+/Users/harshilvadalia/Desktop/Week 3/Datatables/obj/Debug/net9.0/refint/Datatables.dll
+/Users/harshilvadalia/Desktop/Week 3/Datatables/obj/Debug/net9.0/Datatables.pdb
+/Users/harshilvadalia/Desktop/Week 3/Datatables/obj/Debug/net9.0/Datatables.genruntimeconfig.cache
+/Users/harshilvadalia/Desktop/Week 3/Datatables/obj/Debug/net9.0/ref/Datatables.dll

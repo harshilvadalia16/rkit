@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q//MIarDzVs=",
+  "success": true,
+  "projectFilePath": "/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/ASSIGN.csproj",
+  "expectedPackageFiles": [
+    "/Users/harshilvadalia/.nuget/packages/newtonsoft.json/13.0.4/newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

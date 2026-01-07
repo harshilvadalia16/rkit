@@ -1,0 +1,17 @@
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/ASSIGN.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/ASSIGN.AssemblyInfoInputs.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/ASSIGN.AssemblyInfo.cs
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/ASSIGN.csproj.CoreCompileInputs.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/bin/Debug/net9.0/ASSIGN
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/bin/Debug/net9.0/ASSIGN.deps.json
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/bin/Debug/net9.0/ASSIGN.runtimeconfig.json
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/bin/Debug/net9.0/ASSIGN.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/bin/Debug/net9.0/ASSIGN.pdb
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/ASSIGN.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/refint/ASSIGN.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/ASSIGN.pdb
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/ASSIGN.genruntimeconfig.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/ref/ASSIGN.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/ASSIGN.csproj.AssemblyReference.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/bin/Debug/net9.0/Newtonsoft.Json.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 3/ASSIGN/obj/Debug/net9.0/ASSIGN.csproj.Up2Date

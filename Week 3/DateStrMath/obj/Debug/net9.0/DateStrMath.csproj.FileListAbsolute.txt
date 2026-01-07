@@ -1,0 +1,14 @@
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/bin/Debug/net9.0/DateStrMath
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/bin/Debug/net9.0/DateStrMath.deps.json
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/bin/Debug/net9.0/DateStrMath.runtimeconfig.json
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/bin/Debug/net9.0/DateStrMath.dll
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/bin/Debug/net9.0/DateStrMath.pdb
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/obj/Debug/net9.0/DateStrMath.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/obj/Debug/net9.0/DateStrMath.AssemblyInfoInputs.cache
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/obj/Debug/net9.0/DateStrMath.AssemblyInfo.cs
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/obj/Debug/net9.0/DateStrMath.csproj.CoreCompileInputs.cache
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/obj/Debug/net9.0/DateStrMath.dll
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/obj/Debug/net9.0/refint/DateStrMath.dll
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/obj/Debug/net9.0/DateStrMath.pdb
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/obj/Debug/net9.0/DateStrMath.genruntimeconfig.cache
+/Users/harshilvadalia/Desktop/Week 3/DateStrMath/obj/Debug/net9.0/ref/DateStrMath.dll

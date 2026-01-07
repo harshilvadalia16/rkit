@@ -1,0 +1,14 @@
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/bin/Debug/net9.0/serial
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/bin/Debug/net9.0/serial.deps.json
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/bin/Debug/net9.0/serial.runtimeconfig.json
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/bin/Debug/net9.0/serial.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/bin/Debug/net9.0/serial.pdb
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/obj/Debug/net9.0/serial.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/obj/Debug/net9.0/serial.AssemblyInfoInputs.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/obj/Debug/net9.0/serial.AssemblyInfo.cs
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/obj/Debug/net9.0/serial.csproj.CoreCompileInputs.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/obj/Debug/net9.0/serial.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/obj/Debug/net9.0/refint/serial.dll
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/obj/Debug/net9.0/serial.pdb
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/obj/Debug/net9.0/serial.genruntimeconfig.cache
+/Users/harshilvadalia/Desktop/RKIT/Week 4/serial/obj/Debug/net9.0/ref/serial.dll

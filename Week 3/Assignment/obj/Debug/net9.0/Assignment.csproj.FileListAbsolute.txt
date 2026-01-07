@@ -1,0 +1,14 @@
+/Users/harshilvadalia/Desktop/Week 3/Assignment/bin/Debug/net9.0/Assignment
+/Users/harshilvadalia/Desktop/Week 3/Assignment/bin/Debug/net9.0/Assignment.deps.json
+/Users/harshilvadalia/Desktop/Week 3/Assignment/bin/Debug/net9.0/Assignment.runtimeconfig.json
+/Users/harshilvadalia/Desktop/Week 3/Assignment/bin/Debug/net9.0/Assignment.dll
+/Users/harshilvadalia/Desktop/Week 3/Assignment/bin/Debug/net9.0/Assignment.pdb
+/Users/harshilvadalia/Desktop/Week 3/Assignment/obj/Debug/net9.0/Assignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/harshilvadalia/Desktop/Week 3/Assignment/obj/Debug/net9.0/Assignment.AssemblyInfoInputs.cache
+/Users/harshilvadalia/Desktop/Week 3/Assignment/obj/Debug/net9.0/Assignment.AssemblyInfo.cs
+/Users/harshilvadalia/Desktop/Week 3/Assignment/obj/Debug/net9.0/Assignment.csproj.CoreCompileInputs.cache
+/Users/harshilvadalia/Desktop/Week 3/Assignment/obj/Debug/net9.0/Assignment.dll
+/Users/harshilvadalia/Desktop/Week 3/Assignment/obj/Debug/net9.0/refint/Assignment.dll
+/Users/harshilvadalia/Desktop/Week 3/Assignment/obj/Debug/net9.0/Assignment.pdb
+/Users/harshilvadalia/Desktop/Week 3/Assignment/obj/Debug/net9.0/Assignment.genruntimeconfig.cache
+/Users/harshilvadalia/Desktop/Week 3/Assignment/obj/Debug/net9.0/ref/Assignment.dll
